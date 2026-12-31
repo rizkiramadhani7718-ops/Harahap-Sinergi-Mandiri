@@ -1,0 +1,7 @@
+Taruh file dengan nama persis berikut (huruf kecil, .jpg):
+assets/images/logo.png
+assets/images/hero-1.jpg, hero-2.jpg, hero-3.jpg  (lanskap, 1920x900)
+assets/images/about.jpg
+assets/images/divisions/teknologi.jpg, kreatif.jpg, percetakan.jpg, olahraga.jpg
+assets/images/management/komisaris.jpg, direktur-utama.jpg, direktur-operasional.jpg,
+  direktur-sdm.jpg, direktur-keuangan.jpg  (portrait 4:5, mis. 800x1000)
